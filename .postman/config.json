@@ -1,0 +1,14 @@
+{
+  "workspace": {
+    "id": "8013e27f-e05c-43ab-8e96-cc753420621a"
+  },
+  "entities": {
+    "collections": [
+      "../postman/collections/Laravel API REST - Products + Auth.postman_collection.json"
+    ],
+    "environments": [],
+    "specs": [],
+    "flows": [],
+    "globals": []
+  }
+}
